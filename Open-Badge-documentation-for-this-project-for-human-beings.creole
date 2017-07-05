@@ -16,6 +16,6 @@
 **Criteria**
 | narrative | :string: how did they get that badge? |
 
-| Issuer | |
+**Issuer**
 | id | :string: ID of the issuer. should be an IRI. |
 | type | Issuer |
