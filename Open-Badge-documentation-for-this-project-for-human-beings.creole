@@ -7,9 +7,11 @@
 | id | ID of the badge. Can be different depend on the company using it. |
 | name | :URI: of the skill (for the moment). |
 | description | :string: URI of the skill-description (for the moment). |
-| criteria |  |
-| narrative | :string: how did they get that badge? |
+| criteria | :Criteria: |
 | issuer | :Issuer: |
+
+| Criteria |  |
+| narrative | :string: how did they get that badge? |
 
 | Issuer | |
 | id | :string: ID of the issuer. should be an IRI. |
