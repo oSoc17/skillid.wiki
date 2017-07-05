@@ -1,10 +1,11 @@
-| Assertion |
+**Assertion**
+
 | id | :URI: id of the assertion. "ASSERTION'S URI" |
 | recipient | identity : email of the recipient. "RECIPIENT'S EMAIL" |
 | badge |  :Badge: |
 | type | Assertion |
 
-| Badge |  |
+**Badge**
 | id | ID of the badge. Can be different depend on the company using it. |
 | name | :URI: of the skill (for the moment). |
 | type | BadgeClass |
@@ -12,7 +13,7 @@
 | criteria | :Criteria: |
 | issuer | :Issuer: |
 
-| Criteria |  |
+**Criteria**
 | narrative | :string: how did they get that badge? |
 
 | Issuer | |
