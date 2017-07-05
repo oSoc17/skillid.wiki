@@ -1,4 +1,4 @@
-| Assertion | |
+| Assertion |
 | id | URI id of the assertion. "ASSERTION'S URI" |
 | recipient | identity : email of the recipient. "RECIPIENT'S EMAIL" |
 | badge |  
@@ -13,3 +13,9 @@
 
 | issuer | |
 | id | ID of the issuer. should be an IRI. Is a string. |
+
+# example
+
+{{{{{{{{{{{{{{{{{{
+
+}}}}}}}}}}}}}}}}}}
