@@ -9,3 +9,7 @@
 **Criteria**
 
 | narrative | :string: how did they get that badge? |
+
+**issuer**
+
+| id | website of the user |
