@@ -2,10 +2,12 @@
 | id | :URI: id of the assertion. "ASSERTION'S URI" |
 | recipient | identity : email of the recipient. "RECIPIENT'S EMAIL" |
 | badge |  :Badge: |
+| type | Assertion |
 
 | Badge |  |
 | id | ID of the badge. Can be different depend on the company using it. |
 | name | :URI: of the skill (for the moment). |
+| type | BadgeClass |
 | description | :string: URI of the skill-description (for the moment). |
 | criteria | :Criteria: |
 | issuer | :Issuer: |
@@ -15,3 +17,4 @@
 
 | Issuer | |
 | id | :string: ID of the issuer. should be an IRI. |
+| type | Issuer |
