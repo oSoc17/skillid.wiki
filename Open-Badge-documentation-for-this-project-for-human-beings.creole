@@ -11,11 +11,5 @@
 | narrative | how did they get that badge? Is a string. |
 | issuer | |
 
-| issuer | |
+| Issuer | |
 | id | ID of the issuer. should be an IRI. Is a string. |
-
-# example
-
-{{{{{{{{{{{{{{{{{{
-
-}}}}}}}}}}}}}}}}}}
