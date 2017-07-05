@@ -1,15 +1,15 @@
 | Assertion |
-| id | URI id of the assertion. "ASSERTION'S URI" |
+| id | :URI: id of the assertion. "ASSERTION'S URI" |
 | recipient | identity : email of the recipient. "RECIPIENT'S EMAIL" |
-| badge |  
+| badge |  :badge: |
 
 | Badge |  |
-| id | ID of the badge. Can be different depend on the company using it. "BADGE'S ID" |
-| name | URI of the skill (for the moment). "SKILL NAME" |
-| description | URI of the skill (for the moment). "SKILL DESCRIPTION" |
+| id | ID of the badge. Can be different depend on the company using it. |
+| name | :URI: of the skill (for the moment). |
+| description | :string: URI of the skill-description (for the moment). |
 | criteria |  |
-| narrative | how did they get that badge? Is a string. |
+| narrative | :string: how did they get that badge? |
 | issuer | |
 
 | Issuer | |
-| id | ID of the issuer. should be an IRI. Is a string. |
+| id | :string: ID of the issuer. should be an IRI. |
