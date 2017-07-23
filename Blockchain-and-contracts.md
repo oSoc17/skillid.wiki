@@ -8,6 +8,11 @@ It's especially interesting for this project as it would give the possibility fo
 
 ## The implementation
 
-###
+There are two contracts. One is a general contract named badgeHash that was built to be used for any hash with a length under 1024 (to ensure that there isn't an heavy gaz cost due to a mistake somewhere). This hash save the length of the string too, so it can be checked (as the return of a varied length object from another contract is not supported yet).
+
+The second is called sha256badge. It take 256 bytes (as for example the result of a SHA256 hashing) and save them in the blockchain. It is a better implementation than the previous one as it's much less costly and there is less chance for someone to make an error while developing for it.
+
+Both contract are using a mapping which mean that there is no need to verify the receiver, only the sender matter.
 
 ## The issues of using a blockchain for badges
+
