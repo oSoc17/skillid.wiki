@@ -16,3 +16,6 @@ Both contract are using a mapping which mean that there is no need to verify the
 
 ## The issues of using a blockchain for badges
 
+A blockchain (like ethereum's) has many advantage for the verification of badge but it also has multiples issues. First one being that each badge sent necessities gaz, which cost money and require the user to have an ethereum account and also to keep that account furnished (which is against the main principle behind this project which was to make badges easier of use for a lambda person). Second being that ethereum is a very recent technology that is still in development. This mean that there is no way of knowing of whether it would even exist in ten years of time, or what it would look like. As it's a very recent technology there is not a lot of documentation available on Internet and thus not many programmers that have more than basic knowledge of the subject, which make future development harder.
+
+[cont..]
