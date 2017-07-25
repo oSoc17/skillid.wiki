@@ -16,6 +16,17 @@ Both contract are using a mapping which mean that there is no need to verify the
 
 ## The issues of using a blockchain for badges
 
-A blockchain (like ethereum's) has many advantage for the verification of badge but it also has multiples issues. First one being that each badge sent necessities gaz, which cost money and require the user to have an ethereum account and also to keep that account furnished (which is against the main principle behind this project which was to make badges easier of use for a lambda person). Second being that ethereum is a very recent technology that is still in development. This mean that there is no way of knowing of whether it would even exist in ten years of time, or what it would look like. As it's a very recent technology there is not a lot of documentation available on Internet and thus not many programmers that have more than basic knowledge of the subject, which make future development harder.
+A blockchain (like ethereum's) has many advantage for the verification of badge but it also has multiples issues. 
 
-[cont..]
+First one being that each badge sent necessities gaz, which cost money and require the user to have an ethereum account and also to keep that account furnished (which is against the main principle behind this project which was to make badges easier of use for a lambda person).
+
+Second being that ethereum is a very recent technology that is still in development. This mean that there is no way of knowing of whether it would even exist in ten years of time, or what it would look like. Also, as it's a very recent technology there is not a lot of documentation available on Internet and thus there is not many programmers that have more than basic knowledge of the subject, which make future development harder.
+
+Somewhat hinging on those problems is the problem of the non stability of ethereum. One year ago, 1 ETH cost 12.83$. Right now, 1 ETH cost 217.26$. A multiplication by a factor of 17. While it's unlikely this growth will continue exponentially, the possibility exist and need not to be dismissed. Most importantly, this growth can very well be reversed, which would make the miners of ethereum go toward greener pastures (as mining ETH wouldn't be lucrative enough anymore), thereby making more easy for hackers to do a 50%+1 attack (which is a type of attack unique to blockchains, that depend on the hackers having access to more than 50% of the combined computing power of the miners).
+
+## Sources:
+
+http://remix.ethereum.org/#version=soljson-v0.4.13+commit.fb4cb1a.js
+https://www.coingecko.com/en/price_charts/ethereum/usd Consulted the 25/07/2017
+https://steemit.com/crypto-news/@eeks/ethereum-classic-etc-valuation-usd0-71-price-65-lower-fixed-version-updates
+
