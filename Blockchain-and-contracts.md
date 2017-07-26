@@ -26,6 +26,14 @@ Somewhat hinging on those problems is the problem of the non stability of ethere
 
 Lastly, there is the problem of verifying the identities of the people using the blockchain. Because verifying that one account sent a badge to someone is not enough to verify that one person got this badge from this other person. For that there need to be a link between the person described in the badge and the “real” one. This is an issue that is common at almost any computer based verification, and that, for the moment at least, can’t be solved by computers.
 
+## Alternatives to the blockchain
+
+There exist many alternatives to using a blockchains for automating the verification of badges.
+
+The first one and the simplest would be to make an open source website with a database that store hashes. This way any organization wanting to give badge and not bother with manual verification could set up their own websites and verify which badge they sent (or which badges people they accept as issuer sent). It has the advantage of not letting anyone see that badges and which hashes have been issued and being very scalable.
+
+The second on is using Littleton signatures. This has been already partly implemented (if not linked yet). The problem of this method is that it require the user to save their keys and publish their public key. However, his require more knowledge than can be expected of the layman.
+
 ## Sources:
 
 http://remix.ethereum.org/#version=soljson-v0.4.13+commit.fb4cb1a.js
