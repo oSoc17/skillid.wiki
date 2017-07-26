@@ -24,6 +24,8 @@ Second being that ethereum is a very recent technology that is still in developm
 
 Somewhat hinging on those problems is the problem of the non stability of ethereum. One year ago, 1 ETH cost 12.83$. Right now, 1 ETH cost 217.26$. A multiplication by a factor of 17. While it's unlikely this growth will continue exponentially, the possibility exist and need not to be dismissed. Most importantly, this growth can very well be reversed, which would make the miners of ethereum go toward greener pastures (as mining ETH wouldn't be lucrative enough anymore), thereby making more easy for hackers to do a 50%+1 attack (which is a type of attack unique to blockchains, that depend on the hackers having access to more than 50% of the combined computing power of the miners).
 
+Lastly, there is the problem of verifying the identities of the people using the blockchain. Because verifying that one account sent a badge to someone is not enough to verify that one person got this badge from this other person. For that there need to be a link between the person described in the badge and the “real” one. This is an issue that is common at almost any computer based verification, and that, for the moment at least, can’t be solved by computers.
+
 ## Sources:
 
 http://remix.ethereum.org/#version=soljson-v0.4.13+commit.fb4cb1a.js
